@@ -1,0 +1,25 @@
+---
+title: "Computer and Network Security Notes"
+subtitle: "Fundamentals, Ciphers, Hashes, Memory Safety, Web Safety, Network Safety, Policies, Anonymity, Cryptocurrencies "
+author: "Jaskirat Singh Maskeen"
+date: "Jan-Apr 2026"
+toc-title: "Table of Contents"
+geometry: "margin=1in"
+fontsize: 11pt
+header-includes:
+  - \usepackage{hyperref}
+  - \hypersetup{colorlinks=true, linkcolor=blue, urlcolor=blue}
+  - \usepackage{fontspec}
+  - \usepackage{tikz}
+  - \newfontfamily\japanfont{Noto Sans JP}
+abstract: |
+  These notes were compiled during the Jan-Apr 2025 offering of the CS431: Computer and Network Security course, based on \href{https://textbook.cs161.org/}{CS 161 UCB} and \href{https://dl.acm.org/doi/10.5555/2523199}{Cryptography and Network Security: Principles and Practice}.
+  \vspace{0.35cm}  
+  \noindent The aim is to consolidate all the lectures along with written notes and relevant sections from the books to have a manual which one can read along the course. In case of any additions or errors (typos or formatting), please feel free to reach out to me at \texttt{jaskirat.maskeen@iitgn.ac.in}. 
+  \vspace{0.35cm}  
+  \noindent Last Updated: \today
+  \vspace{0.5cm}  
+  I hope this helps future readers \japanfont ¯\\\_(ツ)\_/¯.
+
+  \newpage
+---
